@@ -1,0 +1,12 @@
+{
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "Issue dev của họ chunk yêu cầu từ chối input rỗng và size không dương, còn v0 bỏ qua ràng buộc này. Suite visible vẫn pass nên agent tưởng đã đúng, nhưng suite evaluator trượt edge_empty ở cả 3 tác vụ dev. system_prompt v0 chỉ có lời khuyên chung về điều kiện biên, nên thêm một câu cụ thể cho việc từ chối input rỗng và size không dương.",
+  "lesson": "Before chunking, reject empty input and a nonpositive size. Keep the final partial batch so every item appears in some batch.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 6.0,
+  "predicted_token_change_pct": 6.7
+}
